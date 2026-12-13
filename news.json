@@ -1,5 +1,17 @@
 [
 {
+  "id": "griff-panda-jailed",
+  "date": "2026-12-12",
+  "title": "Panda Jailed Over Two Minutes",
+  "img": "/assets/bia/griff-panda-jailed-20261212.webp",
+  "alt": "A split image. On the left, a panda in a black-and-white striped prison uniform sits slumped on a cot in a snowy stone jail cell, staring glumly at a small brass hourglass in his paw. On the right, a grinning woman with long purple braids, a black tank top and studded leather cuffs stands in a crowded auction hall, holding up a black-and-white panda teapot with a green bamboo handle in one hand and a bidding paddle marked 42 in the other.",
+  "blurb": "<p>Panda is in jail.</p><p>A week ago he was second in the entire state on Day II of SVS Prep, carrying 2128 on his back with 33 million points. Today he's in a cell for using two minutes of speedups on a non-event day.</p><p>Two minutes. That won't heal a decent batch of troops. It barely boils an egg. Somebody saw it anyway, and Panda went straight to jail. No hearing, no warning, no chance to explain. I've seen people get away with worse in this state just by being quiet about it.</p><p>Meanwhile, in the real world, Whaleslaughter found a panda teapot. Sin told her to buy it and smash it. Whaleslaughter placed a bid.</p><p>I don't know if those two stories are connected. I'd rather not find out.</p><p>Panda will be out soon. Until then, if anyone needs him, he'll be in his cell, counting the minutes. Carefully.</p><p>—Griff Harpoon, actually reporting.</p>",
+  "reporter": "Griff Harpoon",
+  "tags": ["Drama"],
+  "alliances": ["NWO"],
+  "states": ["2128"],
+  "characters": ["Panda", "Whaleslaughter", "Sin"]
+},{
   "id": "catty-aslan-hypocrite",
   "date": "2026-12-11",
   "title": "Aslan Bey Is a Hypocrite, and I Have Receipts",
